@@ -1,0 +1,17 @@
+# .NET Build Output
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.cache
+*.log
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
